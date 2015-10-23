@@ -1,1 +1,6 @@
-Bienvenue sur le wiki du projet
+= Bienvenue sur le wiki du projet
+
+== Documentation générée
+
+* link:generated/moijecodemadoc.html[Présentation HTML/RevealJS]
+* link:generated/moijecodemadoc.pdf[Présentation PDF]
